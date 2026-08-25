@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arapy.ia.br/sitemap.xml
