@@ -13,8 +13,8 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body { margin: 0; min-width: 320px; background: var(--yellow); }
+html { scroll-behavior: smooth; overflow-x: clip; }
+body { margin: 0; min-width: 0; overflow-x: hidden; background: var(--yellow); }
 a { color: inherit; }
 button, a { -webkit-tap-highlight-color: transparent; }
 ::selection { color: var(--white); background: var(--blue); }
@@ -143,7 +143,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
   overflow: hidden;
 }
 .section-heading::after {
-  content: "09";
+  content: "14";
   position: absolute;
   right: -10px;
   top: 18px;
@@ -181,6 +181,11 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .project-7 { --project-shadow: var(--blue); background: var(--yellow); }
 .project-8 { --project-shadow: var(--lime); color: var(--white); background: var(--blue); }
 .project-9 { --project-shadow: var(--coral); background: var(--yellow); }
+.project-10 { --project-shadow: var(--yellow); background: var(--coral); }
+.project-11 { --project-shadow: var(--lime); color: var(--white); background: var(--ink); }
+.project-12 { --project-shadow: var(--lime); color: var(--white); background: var(--blue); }
+.project-13 { --project-shadow: var(--coral); background: var(--yellow); }
+.project-14 { --project-shadow: var(--blue); background: var(--lime); }
 .project-inner {
   width: min(100% - 48px, 1240px);
   margin-inline: auto;
@@ -211,13 +216,18 @@ button, a { -webkit-tap-highlight-color: transparent; }
   font-weight: 850;
   letter-spacing: -.07em;
 }
-.project-2 .project-number,
-.project-5 .project-number { color: var(--coral); }
+.project-2 .project-number { color: var(--coral); }
+.project-5 .project-number,
+.project-10 .project-number { color: var(--yellow); }
 .project-3 .project-number,
 .project-6 .project-number,
-.project-8 .project-number { color: var(--lime); }
+.project-8 .project-number,
+.project-11 .project-number,
+.project-12 .project-number { color: var(--lime); }
 .project-7 .project-number,
-.project-9 .project-number { color: var(--blue); }
+.project-9 .project-number,
+.project-14 .project-number { color: var(--blue); }
+.project-13 .project-number { color: var(--coral); }
 .project-eyebrow {
   margin: 0 0 8px;
   color: inherit;
